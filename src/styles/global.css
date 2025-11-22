@@ -1,94 +1,95 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&family=Inter:wght@400;500&family=Manrope:wght@600;700&family=Roboto+Mono:wght@400;500&display=swap');
 
 :root {
-  --radius: 1rem;
-  --background: oklch(0.985 0.008 95);
-  --foreground: oklch(0.26 0.03 95);
+  --radius: 0.625rem;
+  --background: #F6F1EA;
+  --foreground: #2D3142;
 
-  --card: oklch(0.99 0.006 95);
-  --card-foreground: oklch(0.26 0.03 95);
+  --card: #FFFFFF;
+  --card-foreground: #2D3142;
 
-  --popover: oklch(0.995 0.004 95);
-  --popover-foreground: oklch(0.26 0.03 95);
+  --popover: #FFFFFF;
+  --popover-foreground: #2D3142;
 
-  --primary: oklch(0.6 0.12 190);
-  --primary-foreground: oklch(0.98 0.003 95);
+  --primary: #E07A73;
+  --primary-foreground: #FFFFFF;
 
-  --secondary: oklch(0.95 0.015 150);
-  --secondary-foreground: oklch(0.3 0.03 95);
+  --secondary: #2F4A63;
+  --secondary-foreground: #FFFFFF;
 
-  --muted: oklch(0.94 0.01 95);
-  --muted-foreground: oklch(0.52 0.025 95);
+  --muted: #E7E2DA;
+  --muted-foreground: #6C717B;
 
-  --accent: oklch(0.93 0.03 75);
-  --accent-foreground: oklch(0.26 0.03 95);
+  --accent: #E07A73;
+  --accent-foreground: #FFFFFF;
 
-  --destructive: oklch(0.55 0.24 25);
-  --destructive-foreground: oklch(0.98 0.003 95);
-  --border: oklch(0.9 0.01 95);
-  --input: oklch(0.94 0.012 95);
-  --ring: oklch(0.6 0.12 190);
+  --destructive: #C75751;
+  --destructive-foreground: #FFFFFF;
+  --border: #E7E2DA;
+  --input: #E7E2DA;
+  --ring: #E07A73;
 
-  --chart-1: oklch(0.6 0.12 190);
-  --chart-2: oklch(0.66 0.1 125);
-  --chart-3: oklch(0.63 0.08 65);
-  --chart-4: oklch(0.7 0.11 30);
-  --chart-5: oklch(0.64 0.1 310);
+  --chart-1: #2F4A63;
+  --chart-2: #E07A73;
+  --chart-3: #5A8A96;
+  --chart-4: #AFC7CF;
+  --chart-5: #2D3142;
 
-  --sidebar: oklch(0.99 0.006 95);
-  --sidebar-foreground: oklch(0.26 0.03 95);
-  --sidebar-primary: oklch(0.6 0.12 190);
-  --sidebar-primary-foreground: oklch(0.98 0.003 95);
-  --sidebar-accent: oklch(0.94 0.012 95);
-  --sidebar-accent-foreground: oklch(0.3 0.03 95);
-  --sidebar-border: oklch(0.9 0.01 95);
-  --sidebar-ring: oklch(0.6 0.12 190);
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #2D3142;
+  --sidebar-primary: #E07A73;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E7E2DA;
+  --sidebar-accent-foreground: #2D3142;
+  --sidebar-border: #E7E2DA;
+  --sidebar-ring: #E07A73;
 }
 
 :root[data-theme="dark"] {
-  --radius: 1rem;
-  --background: oklch(0.17 0.015 95);
-  --foreground: oklch(0.92 0.02 95);
+  --radius: 0.625rem;
+  --background: #1A1D28;
+  --foreground: #E7E2DA;
 
-  --card: oklch(0.2 0.018 95);
-  --card-foreground: oklch(0.92 0.02 95);
+  --card: #2D3142;
+  --card-foreground: #E7E2DA;
 
-  --popover: oklch(0.2 0.018 95);
-  --popover-foreground: oklch(0.92 0.02 95);
+  --popover: #2D3142;
+  --popover-foreground: #E7E2DA;
 
-  --primary: oklch(0.72 0.12 190);
-  --primary-foreground: oklch(0.16 0.015 95);
+  --primary: #E07A73;
+  --primary-foreground: #FFFFFF;
 
-  --secondary: oklch(0.28 0.015 150);
-  --secondary-foreground: oklch(0.88 0.02 95);
+  --secondary: #2F4A63;
+  --secondary-foreground: #FFFFFF;
 
-  --muted: oklch(0.24 0.012 95);
-  --muted-foreground: oklch(0.7 0.015 95);
+  --muted: #3A3F52;
+  --muted-foreground: #9CA1AA;
 
-  --accent: oklch(0.32 0.025 75);
-  --accent-foreground: oklch(0.9 0.02 95);
+  --accent: #E07A73;
+  --accent-foreground: #FFFFFF;
 
-  --destructive: oklch(0.58 0.26 25);
-  --destructive-foreground: oklch(0.12 0.015 95);
-  --border: oklch(0.32 0.01 95);
-  --input: oklch(0.32 0.01 95);
-  --ring: oklch(0.72 0.12 190);
+  --destructive: #C75751;
+  --destructive-foreground: #FFFFFF;
+  --border: #3A3F52;
+  --input: #3A3F52;
+  --ring: #E07A73;
 
-  --chart-1: oklch(0.72 0.12 190);
-  --chart-2: oklch(0.66 0.1 125);
-  --chart-3: oklch(0.63 0.08 65);
-  --chart-4: oklch(0.7 0.11 30);
-  --chart-5: oklch(0.64 0.1 310);
+  --chart-1: #5A8A96;
+  --chart-2: #E07A73;
+  --chart-3: #AFC7CF;
+  --chart-4: #2F4A63;
+  --chart-5: #6C717B;
 
-  --sidebar: oklch(0.2 0.018 95);
-  --sidebar-foreground: oklch(0.92 0.02 95);
-  --sidebar-primary: oklch(0.72 0.12 190);
-  --sidebar-primary-foreground: oklch(0.16 0.015 95);
-  --sidebar-accent: oklch(0.28 0.015 150);
-  --sidebar-accent-foreground: oklch(0.88 0.02 95);
-  --sidebar-border: oklch(0.32 0.01 95);
-  --sidebar-ring: oklch(0.72 0.12 190);
+  --sidebar: #2D3142;
+  --sidebar-foreground: #E7E2DA;
+  --sidebar-primary: #E07A73;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #3A3F52;
+  --sidebar-accent-foreground: #E7E2DA;
+  --sidebar-border: #3A3F52;
+  --sidebar-ring: #E07A73;
 }
 
 /* Map CSS variables to Tailwind color tokens and radii */
@@ -143,6 +144,15 @@
 
   body {
     @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', Georgia, serif;
+  }
+
+  code, pre {
+    font-family: 'Roboto Mono', 'Courier New', monospace;
   }
 }
 

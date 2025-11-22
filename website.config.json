@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
-    "twitterHandle": "",
+    "name": "T1 Faker",
+    "tagline": "The Unkillable Demon King",
+    "description": "Celebrating Lee 'Faker' Sang-hyeok, the legendary mid-laner and five-time World Champion who redefined competitive League of Legends and became esports' greatest icon.",
+    "ogImage": "/faker-hero-nrKIJ.png",
+    "twitterHandle": "@faker",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "info@t1.gg",
+      "company": "T1 Entertainment & Sports",
       "address": ""
     },
     "legal": {
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
